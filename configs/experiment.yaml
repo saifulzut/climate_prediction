@@ -1,0 +1,17 @@
+random_seed: 42
+cv_folds: 5
+trainer:
+  epochs: 3
+  batch_size: 16
+  learning_rate: 2.0e-5
+  optimizer: AdamW
+  mixed_precision: true
+models:
+  llm: gpt-4
+  baseline_lm: ClimateBERT
+  gcm: simplified_gcm_v1
+tasks:
+  - temperature_anomaly
+  - policy_impact
+  - hurricane_intensity
+  - drought_early_warning

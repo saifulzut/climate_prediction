@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Hybrid LLM–GCM for Climate Prediction & Policy Analysis"
+message: "If you use this repository, please cite the manuscript."
+authors:
+  - family-names: Islam
+    given-names: Md. Shoriful
+  - family-names: X.
+    given-names: Li
+  - family-names: Ahmed
+    given-names: J.
+  - family-names: Shipon
+    given-names: M. Z. H.
+  - family-names: Hasan
+    given-names: S. M. M.
+date-released: 2025-10-06
+license: MIT
